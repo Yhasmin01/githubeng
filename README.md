@@ -1,8 +1,8 @@
 # HubEng
 
-Catálogo vivo de soluções e conhecimento técnico da Diretoria de Engenharia.
+Catálogo vivo de soluções e conhecimento técnico da Diretoria de Transporte e Infraestrutura.
 
-**👉 O HubEng vive na Wiki deste projeto.** Clique em **Wiki** no menu lateral do GitLab para
+**👉 O GitHubEng vive na Wiki deste projeto.** Clique em **Wiki** no menu lateral do GitLab para
 explorar ou cadastrar uma solução — não é necessário conhecer Git.
 
 Este repositório guarda apenas o material de apoio:
